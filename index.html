@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1>GPA Predictor</h1>
+
+      <div class="form-group">
+        <label>Current GPA</label>
+        <input
+          type="number"
+          step="0.01"
+          id="currentGPA"
+          placeholder="e.g. 3.20"
+        />
+      </div>
+
+      <div class="form-group">
+        <label>Completed Hours</label>
+        <input type="number" id="currentHours" placeholder="e.g. 60" />
+      </div>
+
+      <div class="form-group">
+        <label>Expected GPA (This Semester)</label>
+        <input
+          type="number"
+          step="0.01"
+          id="expectedGPA"
+          placeholder="e.g. 3.70"
+        />
+      </div>
+
+      <div class="form-group">
+        <label>Semester Hours</label>
+        <input type="number" id="semesterHours" placeholder="e.g. 15" />
+      </div>
+
+      <button id="calculate">Calculate</button>
+
+      <div class="result" id="result">Calculate علشان يحسب اضغط على</div>
+    </div>
+
+    <div class="result-form" id="resultform">
+      <span id="new-GPa"> صفر</span>
+      <p id="sentense">0</p>
+
+      <button id="again">احسب تانى</button>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
