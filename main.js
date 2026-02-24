@@ -8,6 +8,7 @@ let resultform = document.getElementById("resultform");
 let sentense = document.getElementById("sentense");
 
 let again = document.getElementById("again");
+let exl = document.getElementById("exl");
 
 calculateBtn.onclick = function () {
   let cgpa = parseFloat(currentGPA.value);
@@ -20,11 +21,11 @@ calculateBtn.onclick = function () {
   let newCGPA = totalPoints / totalHours;
 
   document.getElementById("new-GPa").innerText =
-    "GPA الجديد هيكون: " + newCGPA.toFixed(2);
+    newCGPA.toFixed(2) + " : الجديد هيكون GPA ";
 
   resultform.style.display = "block";
 
-  if (newCGPA < 2) {
+  if (newCGPA > 0 && newCGPA < 2) {
     sentense.innerText = "معدل ضعيف ⚠️";
     sentense.style.color = "red";
   } else if (newCGPA < 3) {
@@ -33,16 +34,23 @@ calculateBtn.onclick = function () {
   } else if (newCGPA < 3.5) {
     sentense.innerText = "معدل جيد 🙂";
     sentense.style.color = "blue";
-  } else {
-    sentense.innerText = "ممتاز 🔥";
-    sentense.style.color = "white";
+  } else if (newCGPA > 3.5 && newCGPA < 4) {
+    sentense.innerText = "معدل ممتاز 🔥💀";
+    sentense.style.color = "green";
+    exl.play();
+  } else if (newCGPA > 4) {
+    sentense.innerText = "ادخل بياناتك صحيحة";
+    document.getElementById("new-GPa").innerText = "بيناتك غلط";
+  } else if (newCGPA < 0) {
+    sentense.innerText = "ادخل بياناتك صحيحة";
+    document.getElementById("new-GPa").innerText = "بيناتك غلط";
   }
 
   again.onclick = function () {
     resultform.style.display = "none";
-    currentGPA.value = 0;
-    currentHours.value = 0;
-    expectedGPA.value = 0;
-    semesterHours.value = 0;
+    currentGPA.value = "";
+    currentHours.value = "";
+    expectedGPA.value = "";
+    semesterHours.value = "";
   };
 };
