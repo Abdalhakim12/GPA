@@ -9,6 +9,8 @@ let sentense = document.getElementById("sentense");
 
 let again = document.getElementById("again");
 let exl = document.getElementById("exl");
+let good = document.getElementById("good");
+let bad = document.getElementById("bad");
 
 calculateBtn.onclick = function () {
   let cgpa = parseFloat(currentGPA.value);
@@ -31,9 +33,11 @@ calculateBtn.onclick = function () {
   } else if (newCGPA < 3) {
     sentense.innerText = "معدل متوسط 😐";
     sentense.style.color = "orange";
+    bad.play();
   } else if (newCGPA < 3.5) {
     sentense.innerText = "معدل جيد 🙂";
     sentense.style.color = "blue";
+    good.play();
   } else if (newCGPA > 3.5 && newCGPA < 4) {
     sentense.innerText = "معدل ممتاز 🔥💀";
     sentense.style.color = "green";
