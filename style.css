@@ -20,10 +20,11 @@ body {
   background: #ffffff;
   padding: 35px;
   width: 100%;
-  max-width: 500px;
+  max-width: 600px;
   border-radius: 20px;
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
   transition: 0.3s ease;
+  margin-top: -50px;
 }
 
 .container:hover {
@@ -81,6 +82,7 @@ button {
   font-weight: 600;
   cursor: pointer;
   transition: 0.3s;
+  letter-spacing: 1px;
 }
 
 button:hover {
@@ -96,6 +98,7 @@ button:hover {
   font-weight: 500;
   font-size: 15px;
   color: #1e3c72;
+  letter-spacing: 1px;
 }
 
 /* ================= POPUP RESULT ================= */
@@ -126,8 +129,8 @@ button:hover {
 }
 
 .result-form button {
-  background-color: #75c8ac;
-  color: white;
+  background-color: rgb(99, 86, 86);
+  color: #939caf;
   padding: 12px;
   font-size: 15px;
   width: 60%;
@@ -166,4 +169,25 @@ button:hover {
   .result-form {
     width: 90%;
   }
+}
+.footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 20px 0;
+  font-family: "Rubik", sans-serif;
+  font-size: 20px;
+  color: #777;
+  position: absolute;
+  top: 86%;
+}
+
+.name {
+  color: rgb(0, 255, 242);
+  position: relative;
+}
+
+#clear {
+  margin-top: 20px;
+  letter-spacing: 2px;
+  font-size: 20px;
 }
